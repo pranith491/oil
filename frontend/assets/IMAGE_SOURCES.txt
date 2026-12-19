@@ -1,0 +1,2 @@
+Product photographs are loaded from Unsplash image CDN URLs declared in ../js/app.js.
+Internet access is required for the product photographs and Google Fonts.
